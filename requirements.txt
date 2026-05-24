@@ -1,0 +1,8 @@
+eniseboard
+guizero
+matplotlib
+numpy
+pandas
+pillow
+scikit-learn
+setuptools<81
